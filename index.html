@@ -1,0 +1,333 @@
+<
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EMS Department Command Panel By Sutti</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: #77B5FE;
+            color: #87CEEB;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #1f1f1f;
+            border-bottom: 2px solid #e74c3c;
+        }
+        header img {
+            width: 85px;
+            height: 85px;
+            border-radius: 75%;
+        }
+        h1 {
+            margin-top: 12px;
+            font-size: 32px;
+        }
+        .search-container {
+            text-align: center;
+            margin: 20px auto;
+        }
+        #searchInput {
+            width: 90%;
+            max-width: 500px;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 10px;
+            border: none;
+        }
+        h3 {
+            color: #e74c3c;
+            margin-top: 30px;
+        }
+        .command-container {
+            background-color: #1e1e1e;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #00000080;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .command-container button.copy-btn {
+            background-color: #e74c3c;
+            border: none;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        @media screen and (max-width: 600px) {
+            .command-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .command-container button {
+                width: 100%;
+            }
+        }
+    </style>
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert("Copied: " + text);
+            });
+        }
+
+        function filterCommands() {
+            const input = document.getElementById("searchInput").value.toLowerCase();
+            const containers = document.getElementsByClassName("command-container");
+            for (let container of containers) {
+                const text = container.textContent.toLowerCase();
+                container.style.display = text.includes(input) ? "flex" : "none";
+            }
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <img src="https://i.imgur.com/WrYI2u5.png" alt="EMS Logo">
+    <h1>EMS Department Commands By Sutti</h1>
+</header>
+
+<div class="search-container">
+    <input type="text" id="searchInput" onkeyup="filterCommands()" placeholder="Search commands (e.g., Adrenaline, Bank, Hostage)...">
+</div>
+
+<!-- SUBS Event -->
+<h3>SUBS Event</h3>
+<div class="command-container">
+    EMS To ALL: Doctors loading adrenaline, readying for Subs! Hope to see you there!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors loading adrenaline, readying for Subs! Hope to see you there!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Wishing you all the best in securing and safeguarding the Subs! Stay safe out there.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Wishing you all the best in securing and safeguarding the Subs! Stay safe out there.')">Copy</button>
+</div>
+
+<!-- ACC Event -->
+<h3>ACC Event</h3>
+<div class="command-container">
+    EMS To ALL: Doctors loading adrenaline, readying for ACC! Hope to see you there!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors loading adrenaline, readying for ACC! Hope to see you there!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Wishing you all the best in securing and safeguarding the ACC! Stay safe out there.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Wishing you all the best in securing and safeguarding the ACC! Stay safe out there.')">Copy</button>
+</div>
+
+<!-- BANK Event -->
+<h3>BANK Event</h3>
+<div class="command-container">
+    EMS To ALL: Doctors loading adrenaline, readying for Bank! Hope to see you there!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors loading adrenaline, readying for Bank! Hope to see you there!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Wishing you all the best in securing and safeguarding the Bank! Stay safe out there.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Wishing you all the best in securing and safeguarding the Bank! Stay safe out there.')">Copy</button>
+</div>
+
+<!-- PRISON Protection -->
+<h3>PRISON Protection</h3>
+<div class="command-container">
+    EMS To ALL: Doctors loading adrenaline, readying for Prison Protection! Hope to see you there!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors loading adrenaline, readying for Prison Protection! Hope to see you there!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Doctors start giving adrenaline. Please move closer to the EMS vehicle!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Wishing you all the best in securing and safeguarding the Prison! Stay safe out!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Wishing you all the best in securing and safeguarding the Prison! Stay safe out!')">Copy</button>
+</div>
+
+<!-- MEDLABS Support -->
+<h3>MedLabs Assistance</h3>
+<div class="command-container">
+    EMS To ALL: We are going to start making medicine, please send your free units to MedLabs!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: We are going to start making medicine, please send your free units to MedLabs!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To NG: ETA to MedLabs.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To NG: ETA to MedLabs.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To GOV: ETA to MedLabs.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To GOV: ETA to MedLabs.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To SAHP: ETA to MedLabs.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To SAHP: ETA to MedLabs.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To FIB: ETA to MedLabs.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To FIB: ETA to MedLabs.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LSPD: ETA to MedLabs.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LSPD: ETA to MedLabs.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To ALL: Thanks for your assistance.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Thanks for your assistance.')">Copy</button>
+</div>
+
+<!-- BARRICADE Removal -->
+<h3>Barricade Removal Request</h3>
+<div class="command-container">
+    EMS To ALL: Please everyone remove the barricades, and thank you for your cooperation.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: Please everyone remove the barricades, and thank you for your cooperation.')">Copy</button>
+</div>
+
+<!-- EMERGENCY SITUATIONS -->
+<h3>Emergency Situations</h3>
+<div class="command-container">
+    EMS To GLOBAL: We will take care of the hostage, please drop a call to 911.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To GLOBAL: We will take care of the hostage, please drop a call to 911.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To GLOBAL: Place a 911 call for a store robbery, we will take care of the hostage.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To GLOBAL: Place a 911 call for a store robbery, we will take care of the hostage.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To GLOBAL: If you need any type of assistance, please drop a 911 call.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To GLOBAL: If you need any type of assistance, please drop a 911 call.')">Copy</button>
+</div>
+
+<!-- BACKGROUND CHECK -->
+<h3>Background Check</h3>
+<div class="command-container">
+    EMS To ALL: How Copy?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To ALL: How Copy?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Can I get a BGC on (Player Name)? Thanks in advance!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Can I get a BGC on (Player Name)? Thanks in advance!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: 10-4, much appreciated.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: 10-4, much appreciated.')">Copy</button>
+</div>
+
+<!-- FIB COMMUNICATION -->
+<h3>FIB Communication</h3>
+<div class="command-container">
+    EMS To FIB: How Copy?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To FIB: How Copy?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Requesting a brief meeting at your FIB hall. Kindly let us know your availability.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Requesting a brief meeting at your FIB hall. Kindly let us know your availability.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Affirmative, doctors en route, ETA is 5 minutes.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Affirmative, doctors en route, ETA is 5 minutes.')">Copy</button>
+</div>
+
+<!-- GOVERNMENT COMMUNICATION -->
+<h3>Government (GOV) Communication</h3>
+<div class="command-container">
+    EMS To GOV: How Copy?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To GOV: How Copy?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Requesting a brief meeting at Capitol. Kindly let us know your availability.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Requesting a brief meeting at Capitol. Kindly let us know your availability.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Doctors en route, ETA 5 minutes. Thank you.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Doctors en route, ETA 5 minutes. Thank you.')">Copy</button>
+</div>
+
+<!-- LSPD & SAHP COMMUNICATION -->
+<h3>LSPD & SAHP Communication</h3>
+<div class="command-container">
+    EMS To LSPD: How Copy?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LSPD: How Copy?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To SAHP: How Copy?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To SAHP: How Copy?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Requesting a brief meeting at HQ. Kindly let us know your availability.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Requesting a brief meeting at HQ. Kindly let us know your availability.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Doctors en route, ETA 5 minutes. Thank you.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Doctors en route, ETA 5 minutes. Thank you.')">Copy</button>
+</div>
+
+<!-- NATIONAL GUARD COMMUNICATION -->
+<h3>National Guard (NG) Communication</h3>
+<div class="command-container">
+    EMS To NG: How Copy?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To NG: How Copy?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Requesting a brief meeting at FZ. Kindly let us know your availability.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Requesting a brief meeting at FZ. Kindly let us know your availability.')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Doctors en route, ETA 5 minutes. Thank you.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Doctors en route, ETA 5 minutes. Thank you.')">Copy</button>
+</div>
+
+<!-- EMS INTERNAL COMMUNICATION -->
+<h3>EMS Communication</h3>
+<div class="command-container">
+    EMS To LAST: Good Copy!
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Good Copy!')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: We are prepared and awaiting your arrival at PH.
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: We are prepared and awaiting your arrival at PH.')">Copy</button>
+</div>
+
+<!-- SECURE AREAS ENTRY REQUEST -->
+<h3>Permission to Enter Secure Areas</h3>
+<div class="command-container">
+    EMS To LAST: Can I get permission to enter the DOC parking?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Can I get permission to enter the DOC parking?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Can I get permission to enter the FIB parking?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Can I get permission to enter the FIB parking?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Can I get permission to enter the LSPD parking?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Can I get permission to enter the LSPD parking?')">Copy</button>
+</div>
+<div class="command-container">
+    EMS To LAST: Can I get permission to enter the SAHP parking?
+    <button class="copy-btn" onclick="copyToClipboard('EMS To LAST: Can I get permission to enter the SAHP parking?')">Copy</button>
+</div>
+<!-- More By Sutti! -->
+<h3>Permission to More By Sutti!</h3>
+<div class="command-container">
+
+</div>
+
+</body>
+</html>
